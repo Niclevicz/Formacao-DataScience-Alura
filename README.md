@@ -8,17 +8,17 @@ Este repositório serve como um registro do meu aprendizado e prática nas princ
 
 Este repositório está organizado em pastas, onde cada uma corresponde a um curso específico da Formação Data Science da Alura:
 
-1.  `1-Analise-Visualizacao-Dados`: Notebooks e dados do curso inicial de Data Science.
-2.1. `2.1-Python-Pandas-tratando-analisando-dados`: Atividades sobre tratamento e análise com Pandas.
-2.2. `2.2-Pandas-conhecendo-biblioteca`: Exercícios introdutórios à biblioteca Pandas.
-3.  `3-Estatistica-com-python-frequencias-medidas`: Códigos sobre estatística descritiva, frequências e medidas.
-4.  `4-Probabilidades-amostragem`: Estudos sobre probabilidade e técnicas de amostragem.
-5.  `5-Estatistica-com-python-teste-de-normalidade-etapas-de-um-teste`: Aplicação de testes de normalidade e etapas de testes estatísticos.
-6.  `6-Regressao-linear-testando-relacoes-prevendo-resultados`: Notebooks sobre regressão linear básica.
-7.  `7-Regressao-linear-tecnicas-avancadas-de-modelagem`: Aprofundamento em técnicas de modelagem com regressão linear.
-8.  `8-Data-Visualization-criacao-de-graficos-com-Matplotlib`: Criação de gráficos com a biblioteca Matplotlib.
-9.  `9-Data-Science-testes-estatisticos-com-python`: Aplicação de testes estatísticos em projetos de Data Science.
-10. `10-Analise-de-experimentos-testes-mapas-de-cores-analises-dos-dados`: Códigos sobre planejamento e análise de experimentos.
+1.  `1.Analise-Visualizacao-Dados`: Notebooks e dados do curso inicial de Data Science.
+2. `2.Python-Pandas-tratando-analisando-dados`: Atividades sobre tratamento e análise com Pandas.
+3. `3.Pandas-conhecendo-biblioteca`: Exercícios introdutórios à biblioteca Pandas.
+4.  `4.Estatistica-com-python-frequencias-medidas`: Códigos sobre estatística descritiva, frequências e medidas.
+5.  `5.Probabilidades-amostragem`: Estudos sobre probabilidade e técnicas de amostragem.
+6.  `6.Estatistica-com-python-teste-de-normalidade-etapas-de-um-teste`: Aplicação de testes de normalidade e etapas de testes estatísticos.
+7.  `7.Regressao-linear-testando-relacoes-prevendo-resultados`: Notebooks sobre regressão linear básica.
+8.  `8.Regressao-linear-tecnicas-avancadas-de-modelagem`: Aprofundamento em técnicas de modelagem com regressão linear.
+9.  `9.Data-Visualization-criacao-de-graficos-com-Matplotlib`: Criação de gráficos com a biblioteca Matplotlib.
+10.  `10.Data-Science-testes-estatisticos-com-python`: Aplicação de testes estatísticos em projetos de Data Science.
+11. `11.Analise-de-experimentos-testes-mapas-de-cores-analises-dos-dados`: Códigos sobre planejamento e análise de experimentos.
 
 ## 💻 Pré-requisitos
 
