@@ -74,7 +74,7 @@ Para explorar os notebooks Jupyter (`.ipynb`) com as atividades e análises dest
 
 ## 🎓 Certificações Alura - Formação Data Science
 
-Os certificados de conclusão de cada curso desta formação podem ser encontrados em formato PDF dentro das respectivas pastas de curso neste repositório. Eles documentam a conclusão e o aprendizado adquirido em cada etapa.
+Os certificados de conclusão de cada curso desta formação podem ser encontrados em formato PNG dentro das respectivas pastas de curso neste repositório. Eles documentam a conclusão e o aprendizado adquirido em cada etapa.
 
 ## 📝 Licença
 
